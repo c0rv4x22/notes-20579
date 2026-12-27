@@ -1,0 +1,8 @@
+name: notes
+on:
+  issue_comment:
+jobs:
+  note:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
